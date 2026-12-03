@@ -1,0 +1,17 @@
+# /etc/systemd/system/kasaaf.service — alternative à Docker (Node 22 installé sur le VPS).
+[Unit]
+Description=KasAaf (Next.js)
+After=network.target
+
+[Service]
+Type=simple
+User=kasaaf
+WorkingDirectory=/opt/kasaaf/.next/standalone
+EnvironmentFile=/opt/kasaaf/.env
+Environment=NODE_ENV=production NODE_NO_WARNINGS=1 PORT=3000 HOSTNAME=127.0.0.1
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

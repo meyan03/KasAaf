@@ -1,0 +1,47 @@
+.hp-nav-menu { position: relative; }
+.hp-nav-menu summary { cursor: pointer; color: rgba(255,255,255,.75); font-size: 14px; white-space: nowrap; }
+.hp-nav-menu summary.active, .hp-nav-menu summary:hover { color: var(--gold); }
+.hp-nav-menu > div { position: absolute; top: calc(100% + 20px); right: 0; min-width: 240px; padding: 18px; background: var(--ink); border: 1px solid var(--gold); box-shadow: var(--shadow); display: grid; gap: 16px; }
+.hp-nav-menu a { white-space: nowrap; }
+.hp-mobile-menu summary { padding: 16px 0; cursor: pointer; }
+.hp-mobile-menu a { padding-left: 16px; }
+.hp-nav-menu summary:focus-visible, .hp-mobile-menu summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
+.hotel-partners h2 { font-size: clamp(30px, 3.5vw, 48px); }
+.hotel-partners h3 { font-size: 21px; line-height: 1.35; }
+.hotel-partners .inner-hero .hp-pilot-note { font-size: 15px; color: var(--gold); }
+.hotel-partners .inner-hero .primary-link { margin-top: 22px; display: inline-flex; }
+.hp-four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.hp-four article, .hp-steps li { background: var(--white); border: 1px solid var(--line); padding: 28px; }
+.hp-four article > svg { color: var(--gold-dark); width: 30px; height: 30px; margin-bottom: 22px; }
+.hp-four article p { margin-bottom: 0; color: var(--muted); }
+.hp-conditions table { border-collapse: collapse; width: 100%; background: var(--white); }
+.hp-conditions th, .hp-conditions td { padding: 22px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.hp-conditions th { width: 23%; color: var(--gold-dark); }
+.hp-label { background: var(--ink); color: var(--paper); }
+.hp-label .eyebrow { color: var(--gold); }
+.hp-checks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; list-style: none; padding: 0; margin: 28px 0; }
+.hp-checks li { display: flex; gap: 14px; }
+.hp-checks svg { color: var(--gold); flex-shrink: 0; }
+.hp-steps { list-style: none; padding: 0; }
+.hp-steps span { font-family: 'JetBrains Mono', monospace; color: var(--gold-dark); display: block; margin-bottom: 20px; }
+.hp-gold { background: var(--gold); color: var(--ink); padding: 32px 0; }
+.hp-gold strong { display: block; font-size: 23px; }
+.hp-gold small { display: block; margin-top: 8px; }
+.hp-faq details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+.hp-faq summary { cursor: pointer; font-weight: 600; }
+.hp-faq p { margin: 18px 0 0; }
+.hp-application { max-width: 960px; scroll-margin-top: 100px; }
+.hp-application fieldset { margin: 28px 0; padding: 22px 0; border: 0; border-top: 1px solid var(--line); min-width: 0; }
+.hp-application legend { padding-right: 16px; font-size: 23px; font-family: 'Instrument Serif', Georgia, serif; }
+.hp-application input:not([type='checkbox']), .hp-application select { width: 100%; min-width: 0; border: 1px solid var(--line); padding: 12px; background: var(--white); color: var(--ink); border-radius: var(--radius); font: inherit; }
+.hp-checkboxes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.hp-checkboxes label { display: flex; gap: 12px; align-items: start; }
+.hp-checkboxes input { margin-top: 7px; accent-color: var(--gold-dark); }
+.hp-application a { text-decoration: underline; }
+.hp-confirmation pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 15px/1.8 'DM Sans', sans-serif; background: var(--paper); border: 1px solid var(--line); padding: 24px; }
+.hp-bottom { padding-bottom: 50px; color: var(--muted); }
+.hp-group-callout { margin-top: 24px; margin-bottom: 32px; padding: 30px; border: 1px solid var(--gold); background: var(--cream); }
+.hp-group-callout h2 { font-size: 32px; }
+.hp-group-callout .primary-link { display: inline-flex; }
+@media (max-width: 900px) { .hp-four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .hp-four, .hp-checkboxes, .hp-checks { grid-template-columns: 1fr; } .hp-conditions th, .hp-conditions td { padding: 14px 10px; overflow-wrap: anywhere; } .hp-conditions th { width: 30%; } .hp-application .bk-panel { padding: 20px; } }

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-label="Logo KasAaf option C">
+  <g transform="translate(62 42)">
+    <path d="M160 25 281 73v94c0 79-49 136-121 169C88 303 39 246 39 167V73Z" fill="#0B1220"/>
+    <path d="m86 175 74-67 74 67" fill="none" stroke="#C8A96B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M111 170v70m98-70v70M160 109v131" fill="none" stroke="#F7F3EA" stroke-width="13" stroke-linecap="round"/>
+    <path d="m143 259 13 13 28-32" fill="none" stroke="#C8A96B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="410" y="247" fill="#0B1220" font-family="Avenir Next, Montserrat, Arial, sans-serif" font-size="168" font-weight="500" letter-spacing="-7">KasAaf</text>
+  <text x="420" y="320" fill="#806539" font-family="Avenir Next, Montserrat, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="10">LOGEMENTS VÉRIFIÉS · SÉJOURS PROTÉGÉS</text>
+</svg>

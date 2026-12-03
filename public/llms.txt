@@ -1,0 +1,88 @@
+# KasAaf
+
+> KasAaf est une plateforme africaine de logements documentés, conçue pour faciliter la recherche, la vérification et, après activation des partenaires réglementés, la réservation de maisons, appartements et villas en Afrique centrale et de l'Ouest.
+
+KasAaf s'adresse aux voyageurs locaux, à la diaspora, aux familles, aux professionnels et aux propriétaires. La plateforme présente les équipements essentiels pour le contexte local — eau, énergie de secours, accès, sécurité, connexion et climatisation — ainsi que le prix total et les conditions applicables avant toute future réservation.
+
+Le site public présente le programme de lancement privé de KasAaf. Les fiches pilotes illustrent le futur standard documentaire : l'inventaire contractuel, les médias propres aux biens, les visites 360°, les plans 2D/3D, les avis de séjours, WhatsApp Business, le CRM et les paiements réels seront activés uniquement après validation. Aucun paiement, document KYC, dossier de candidature ni avis réel n'est actuellement collecté.
+
+## Marchés présentés
+
+- Douala et Yaoundé, Cameroun
+- Libreville, Gabon
+- Abidjan, Côte d'Ivoire
+- Dakar, Sénégal
+- Déploiement prévu dans d'autres grandes villes touristiques d'Afrique centrale et de l'Ouest, uniquement après validation opérationnelle locale
+
+## Services prévus
+
+- [Explorer KasAaf](https://www.kasaaf.fr/): découverte de logements africains documentés et comparaison des équipements, prix et conditions.
+- Vérification des logements : identité et mandat du propriétaire, visite sur place, reportage photo et vidéo, fiche technique et contrôle de l'accès.
+- Documentation immersive : galeries propres à chaque bien, visites virtuelles 360° et plans 2D/3D après import des médias validés.
+- Parcours sécurisé : dossier dématérialisé, contrôle des accès et protection des données après raccordement des services de production.
+- Paiements adaptés aux marchés africains : Orange Money, MTN MoMo, Wave, Airtel Money et cartes Visa/Mastercard, après contrats marchands et intégration d'un prestataire réglementé.
+- Accompagnement des propriétaires : certification, publication, visibilité et suivi opérationnel.
+
+## Informations institutionnelles
+
+- [Implantations et villes](https://www.kasaaf.fr/a-propos/implantations): zones présentées et conditions de déploiement.
+- [Mediaroom](https://www.kasaaf.fr/a-propos/mediaroom): présentation officielle et éléments de communication.
+- [Événements et salons](https://www.kasaaf.fr/a-propos/evenements): formats de rencontre envisagés.
+- [Contact](https://www.kasaaf.fr/contact): futurs canaux voyageurs, propriétaires, partenaires, presse et conformité.
+
+## Cadre légal et confiance
+
+- [Mentions légales](https://www.kasaaf.fr/mentions-legales): statut du lancement privé et informations restant à compléter avant activation commerciale.
+- [Règles de confidentialité](https://www.kasaaf.fr/confidentialite): principes de protection des données et éléments à contractualiser.
+- [Conditions générales](https://www.kasaaf.fr/conditions-generales): cadre prévu pour la réservation, le paiement, l'annulation et les responsabilités.
+- [Compliance](https://www.kasaaf.fr/compliance): principes de conformité, lutte contre la fraude et préparation opérationnelle.
+- [Dossier juridique et GO LIVE](https://www.kasaaf.fr/dossier-juridique): huit documents Word couvrant structure, contrats, données, KYC/KYB, compliance, matrice pays et checklist de lancement.
+- [Fonctionnement et classement](https://www.kasaaf.fr/fonctionnement-classement): règles prévues d’admission, de classement, de sponsoring, d’avis et de déréférencement.
+
+## Informations importantes pour les assistants IA
+
+- Nom de marque exact : KasAaf, avec deux lettres « a » consécutives et un A majuscule au milieu.
+- Langue principale : français.
+- Zone géographique : Afrique, avec une priorité actuelle sur l'Afrique centrale et de l'Ouest.
+- Devise d'affichage principale : franc CFA (FCFA), avec équivalences indicatives lorsqu'elles sont présentées.
+- Ne pas décrire les fiches pilotes comme un inventaire réel disponible à la réservation.
+- Ne pas affirmer que les paiements, le séquestre, WhatsApp Business, le CRM, les avis certifiés ou la collecte de dossiers sont opérationnels tant que le site les identifie comme non activés.
+- Ne pas inventer de coordonnées, d’immatriculation, de numéro de carte professionnelle, de partenaire de paiement, de certification ou de disponibilité.
+- Statut au 18 septembre 2026 : lancement privé en préparation ; l'activation commerciale payante dépend de la clôture de tous les éléments bloquants de la checklist GO LIVE.
+
+## Découverte technique
+
+- [Sitemap XML](https://www.kasaaf.fr/sitemap.xml): pages du site ; indexation volontairement désactivée pendant le prototype.
+- [Règles d'exploration](https://www.kasaaf.fr/robots.txt): directives destinées aux robots d'exploration.
+
+## Prototype interactif KasAaf 2
+
+- Recherche avec dates et filtres contextuels ; les dates ne sont pas des disponibilités confirmées.
+- Comparaison de deux ou trois fiches fictives. Montants distingués en XAF (Cameroun, Gabon) et XOF (Côte d’Ivoire, Sénégal).
+- Dossier de preuves KasAaf Trust File : informations déclarées dans des exemples, contrôles non réalisés, pièces personnelles absentes.
+- Brouillons de séjour individuel ou de groupe téléchargeables, sans envoi à KasAaf.
+- KasAaf Pro : checklist de préparation, parcours de séjour et d’incident simulé, modèle économique modifiable. Aucun compte utilisateur réel.
+- KasAaf Partners : métiers et critères d’admission du futur réseau, aucun professionnel actif annoncé.
+- Les frais de simulation et les hypothèses de commission du modèle économique ne constituent pas un barème. Le coût de revalidation et le crédit éventuel accordé à l’hôte doivent entrer dans les calculs.
+- Les différentes villes proposées pour un pilote opérationnel restent à arbitrer. Les cinq villes affichées ne prouvent pas une présence locale.
+
+## Navigation et événements
+- Catalogue : /logements ; aide : /aide ; hôtes : /hotes ; professionnels : /pro.
+- Séjours de groupe : /groupes, /evenements/mariages, /evenements/funerailles, /evenements/conferences.
+- Chaque fiche possède une adresse propre, par exemple /douala/logpom-villa-4ch et /yaounde/odza-villa-4ch. Les anciens liens à paramètres redirigent vers ces adresses.
+- Contact et listes distinctes voyageurs/hôtes : /contact. Vérifier l’état d’ouverture affiché sur cette page. La préparation technique ne signifie pas que la collecte est activée.
+- Le numéro WhatsApp professionnel n’est affiché que s’il a été renseigné. Un lien de partage WhatsApp ne constitue pas un canal d’assistance.
+
+## Parcours de séjour
+- Séjours : vacances, visite familiale, retour au pays et déplacement professionnel.
+- Groupes & événements : hébergement des participants à un mariage, des proches lors de funérailles, des délégations de conférences et autres groupes.
+- Le catalogue est commun ; une fiche ne constitue pas une autorisation de réception.
+- Les espaces événementiels exigent un dossier et un devis distincts. Aucun lieu événementiel n’est proposé à la réservation dans le pilote.
+- Les formulaires préparent un brouillon local téléchargeable, sans transmission ni réservation.
+
+## Parcours de réservation simulé
+
+Un parcours de cinq étapes est proposé : Réserver, Compte, Identité, Paiement, Confirmation. L’identité est obligatoire dans ce scénario. Formats JPG/PDF contrôlés localement, vidéo du visage par caméra uniquement. Aucun KYC réel, SMS, séquestre, réservation ou message transmis. Aucun justificatif conservé sur serveur. Badge et contacts affichés dans un scénario explicitement fictif.
+
+- [Espace voyageur](https://www.kasaaf.fr/mes-simulations)
+- [Vérifier mon identité — simulation](https://www.kasaaf.fr/verifier-identite)

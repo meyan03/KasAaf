@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+dist/
+data/
+*.sqlite
+*.sqlite-*
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.wrangler/
